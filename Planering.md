@@ -1,4 +1,4 @@
-# **La Mano Italiano planering**
+# **La Mano Italiano**
 
 _La Mano Italiano är ett pizza företag som erbjuder web beställning. Hemsidan är responsiv och fungerar för alla enheter större än 300px i bred. La Mano Italiano strävar alltid efter det bästa och det appliceras även på deras hemsida._
 
@@ -22,3 +22,4 @@ Personal bilderna kommer att manipuleras och fixas med hjälp av bildbehandling 
 
 ### **_Idéer om layout:_**
 * [Index layout desktop](https://github.com/itggot-felix-hornfeldt/slutprojekt-webbutveckling/blob/master/misc/index_html_idea.jpg)
+* [Index layout mobile](https://github.com/itggot-felix-hornfeldt/slutprojekt-webbutveckling/blob/master/misc/index_html_idea_mobile.jpg)
