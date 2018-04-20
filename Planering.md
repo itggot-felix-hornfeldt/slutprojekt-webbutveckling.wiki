@@ -6,7 +6,7 @@ _La Mano Italiano är ett pizza företag som erbjuder web beställning. Hemsidan
 
 ## **_Sidor:_**
 * Kundvagn, förhandsvisa order samt funktion för att beställa, responsive
-* Personal, Främst bilder som visar den goda moralen och goa personalen hos _> La Mano Italiano_
+* Personal, Främst bilder som visar den goda moralen och goa personalen hos _La Mano Italiano_
 * Meny visar alla pizzor, kebaber samt sallader som erbjuds, med priser och möjliga special erbjudanden
 * Hem visar special erbjudanden, öppettider och telefon nummer och adress, bild på personal, reviews av kunder.
 
