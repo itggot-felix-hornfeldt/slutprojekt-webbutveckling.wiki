@@ -23,3 +23,4 @@ Personal bilderna kommer att manipuleras och fixas med hjälp av bildbehandling 
 ### **_Idéer om layout:_**
 * [Index layout desktop](https://github.com/itggot-felix-hornfeldt/slutprojekt-webbutveckling/blob/master/misc/index_html_idea.jpg)
 * [Index layout mobile](https://github.com/itggot-felix-hornfeldt/slutprojekt-webbutveckling/blob/master/misc/index_html_idea_mobile.jpg)
+* [When hamburger menu is toggled](https://github.com/itggot-felix-hornfeldt/slutprojekt-webbutveckling/blob/master/misc/header_idea_when_toggled.jpg)
