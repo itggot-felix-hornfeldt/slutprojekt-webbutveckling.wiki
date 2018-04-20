@@ -1,0 +1,1 @@
+Copyright Felix Hörnfeldt and _> La Mano Italiano_
