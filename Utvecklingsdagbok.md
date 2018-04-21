@@ -1,3 +1,17 @@
+# **2018-04-21**
+
+## **_Vad har jag gjort idag?_**
+* Idag har jag gjort klart ruby scriptet som genererar menyn.
+* Jag har designat klart menu.html.erb för desktop samt mobile 
+* Jag har gjort en skiss om hur cart.html.erb ska se ut
+
+## **_Vad ska jag göra nästa gång?_**
+* Nästa gång ska jag fixa menu.html.erb så att denna fungerar för alla media queries som används just nu
+* Jag ska även försöka börja med cart.html.erb baserat på skissen jag gjorde idag
+* Förhoppningsvis kunna börja på index.html.erb
+
+***
+
 # **2018-04-20**
 
 ## **_Vad har jag gjort idag?_**
