@@ -1,3 +1,15 @@
+# **2018-04-26**
+
+## **_Vad har jag gjort idag?_**
+* Jag har skrivit klart cart.html
+* Jag har anpassat cart.html för mobil storlek
+* Scriptet för att generera cart items är även klar
+
+## **_Vad ska jag göra nästa gång?_**
+* Nästa gång ska jag fixa menu.html för alla units
+* Jag ska påbörja personal.html
+* Om möjligt kanske börja med index.html
+
 # **2018-04-21**
 
 ## **_Vad har jag gjort idag?_**
