@@ -1,6 +1,21 @@
 # **2018-04-26**
 
 ## **_Vad har jag gjort idag?_**
+* Jag har fixat javascriptet så att onclick och onload fungerar
+* Jag har anpassat menu.html för mobiler mindre än 320px
+
+## **_Vad har jag lärt mig idag_**
+* Jag har lärt mig jquery function $(function(){})
+
+## **_Vad ska jag göra nästa gång?_**
+* Jag ska påbörja personal.html
+* Samt påbörja Photoshop redigering
+
+***
+
+# **2018-04-26**
+
+## **_Vad har jag gjort idag?_**
 * Jag har skrivit klart cart.html
 * Jag har anpassat cart.html för mobil storlek
 * Scriptet för att generera cart items är även klar
