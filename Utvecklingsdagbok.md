@@ -8,7 +8,7 @@
 * Jag har lärt mig jquery function $(function(){})
 
 ## **_Vad ska jag göra nästa gång?_**
-* Jag ska påbörja personal.html
+* Jag ska påbörja staff.html
 * Samt påbörja Photoshop redigering
 
 ***
@@ -22,7 +22,7 @@
 
 ## **_Vad ska jag göra nästa gång?_**
 * Nästa gång ska jag fixa menu.html för alla units
-* Jag ska påbörja personal.html
+* Jag ska påbörja staff.html
 * Om möjligt kanske börja med index.html
 
 ***
