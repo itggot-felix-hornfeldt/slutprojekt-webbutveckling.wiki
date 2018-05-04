@@ -1,4 +1,16 @@
-# **2018-04-26**
+# **2018-05-04**
+
+## **_Vad har jag gjort idag?_**
+* Jag har hittat bilder för staff.html som ska redigeras med psd
+* Jag har påbörjat layouten för staff.html
+
+## **_Vad ska jag göra nästa gång?_**
+* Göra klart staff.html
+* Påbörja Photoshop redigering
+
+***
+
+# **2018-04-27**
 
 ## **_Vad har jag gjort idag?_**
 * Jag har fixat javascriptet så att onclick och onload fungerar
