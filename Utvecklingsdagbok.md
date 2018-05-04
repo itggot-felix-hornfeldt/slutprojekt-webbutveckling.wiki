@@ -5,7 +5,7 @@
 * Jag har anpassat menu.html för mobiler mindre än 320px
 
 ## **_Vad har jag lärt mig idag_**
-* Jag har lärt mig jquery function $(function(){})
+* Jag har lärt mig jquery functionen $(function(){})
 
 ## **_Vad ska jag göra nästa gång?_**
 * Jag ska påbörja staff.html
