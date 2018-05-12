@@ -1,6 +1,17 @@
 # **2018-05-04**
 
 ## **_Vad har jag gjort idag?_**
+* Jag har gjort klart staff.html med hjälp av flexbox istället för grid, även anpassat för alla enheter
+
+## **_Vad ska jag göra nästa gång?_**
+* Påbörja Photoshop redigering
+* Påbörja contact.html
+
+***
+
+# **2018-05-04**
+
+## **_Vad har jag gjort idag?_**
 * Jag har hittat bilder för staff.html som ska redigeras med psd
 * Jag har påbörjat layouten för staff.html
 
