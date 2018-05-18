@@ -1,3 +1,16 @@
+# **2018-05-18**
+
+## **_Vad har jag gjort idag?_**
+* Jag har gjort klart första delen av fyra i index.html:s main element.
+* Jag har skrivit ett script som genererar olika typer av bilder och text för index.html:s main element.
+
+## **_Vad ska jag göra nästa gång?_**
+* Fortsätta med index.html
+* Kanske påbörja contact.html
+* Påbörja Photoshop redigering
+
+***
+
 # **2018-05-12**
 
 ## **_Vad har jag gjort idag?_**
