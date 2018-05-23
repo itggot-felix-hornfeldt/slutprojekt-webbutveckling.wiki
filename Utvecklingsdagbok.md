@@ -1,3 +1,15 @@
+# **2018-05-22**
+
+## **_Vad har jag gjort idag?_**
+* Jag har gjort klart template för index.html, det enda som behöver göras där nu är att göra en psd bild.
+* Jag har även gjort klart contact.html till två tredjedelar.
+
+## **_Vad ska jag göra nästa gång?_**
+* Göra klart contact.html
+* Photoshop!!!!!!!!!!!!!!!!!!!!!!!!!
+
+***
+
 # **2018-05-18**
 
 ## **_Vad har jag gjort idag?_**
