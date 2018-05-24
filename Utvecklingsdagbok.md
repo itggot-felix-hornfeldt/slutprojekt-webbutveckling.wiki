@@ -1,3 +1,12 @@
+# **2018-05-24**
+
+## **_Vad har jag gjort idag?_**
+* Jag har gjort klart contact.html samt anpassat dennas innehåll för telefoner eller enheter mindre 588px i width.
+* Jag har anpassat index.html för telefoner eller enheter mindre 588px i width.
+
+## **_Vad ska jag göra nästa gång?_**
+* Photoshop!!!!!!!!!!!!!!!!!!!!!!!!!
+
 # **2018-05-22**
 
 ## **_Vad har jag gjort idag?_**
