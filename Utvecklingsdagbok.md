@@ -6,6 +6,8 @@
 ## **_Vad var svårt?_**
 * Att få till photoshopen för alla bilder och hitta bästa designen.
 
+***
+
 # **2018-05-24**
 
 ## **_Vad har jag gjort idag?_**
@@ -14,6 +16,8 @@
 
 ## **_Vad ska jag göra nästa gång?_**
 * Photoshop!!!!!!!!!!!!!!!!!!!!!!!!!
+
+***
 
 # **2018-05-22**
 
