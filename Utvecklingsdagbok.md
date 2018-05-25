@@ -1,3 +1,11 @@
+# **2018-05-25**
+
+## **_Vad har jag gjort idag?_**
+* Jag har gjort klar all photoshop och hemsidan är nu redo för publicering.
+
+## **_Vad var svårt?_**
+* Att få till photoshopen för alla bilder och hitta bästa designen.
+
 # **2018-05-24**
 
 ## **_Vad har jag gjort idag?_**
